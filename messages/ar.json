@@ -1,0 +1,223 @@
+{
+  "common": {
+    "loading": "جاري التحميل...",
+    "error": "حدث خطأ ما",
+    "retry": "أعد المحاولة",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "back": "رجوع",
+    "close": "إغلاق",
+    "yes": "نعم",
+    "no": "لا"
+  },
+  "navbar": {
+    "storeName": "المتجر",
+    "searchPlaceholder": "ابحث عن العطور...",
+    "cart": "السلة",
+    "menu": "القائمة",
+    "home": "الرئيسية",
+    "products": "المنتجات",
+    "categories": "الفئات",
+    "about": "من نحن",
+    "contact": "اتصل بنا"
+  },
+  "footer": {
+    "copyright": "© {year} جميع الحقوق محفوظة",
+    "quickLinks": "روابط سريعة",
+    "followUs": "تابعنا",
+    "contact": "تواصل معنا",
+    "privacy": "سياسة الخصوصية",
+    "terms": "الشروط والأحكام"
+  },
+  "bottomNav": {
+    "home": "الرئيسية",
+    "products": "المنتجات",
+    "cart": "السلة",
+    "search": "البحث"
+  },
+  "hero": {
+    "shopNow": "تسوق الآن",
+    "discover": "اكتشف"
+  },
+  "productCard": {
+    "addToCart": "أضف للسلة",
+    "outOfStock": "غير متوفر",
+    "saleBadge": "تخفيض",
+    "newBadge": "جديد",
+    "featuredBadge": "مميز",
+    "viewDetails": "عرض التفاصيل"
+  },
+  "productDetail": {
+    "addToCart": "أضف للسلة",
+    "quantity": "الكمية",
+    "gallery": "معرض الصور",
+    "notes": "المكونات",
+    "topNotes": "المقدمة",
+    "heartNotes": "القلب",
+    "baseNotes": "الأساس",
+    "description": "الوصف",
+    "details": "التفاصيل",
+    "fragrance": "العطر",
+    "volume": "الحجم",
+    "concentration": "التركيز",
+    "share": "مشاركة"
+  },
+  "cart": {
+    "title": "سلة التسوق",
+    "empty": "سلتك فارغة",
+    "emptySubtitle": "أضف منتجات لتظهر هنا",
+    "total": "المجموع",
+    "subtotal": "المجموع الفرعي",
+    "checkout": "إتمام الطلب",
+    "remove": "إزالة",
+    "continueShopping": "متابعة التسوق",
+    "quantity": "الكمية"
+  },
+  "search": {
+    "placeholder": "ابحث عن العطور...",
+    "noResults": "لا توجد نتائج",
+    "results": "النتائج",
+    "search": "بحث"
+  },
+  "categories": {
+    "title": "تسوق حسب الفئة",
+    "viewAll": "عرض الكل",
+    "browse": "تصفح"
+  },
+  "featured": {
+    "title": "المنتجات المميزة",
+    "subtitle": "مجموعتنا المختارة",
+    "viewAll": "عرض الكل"
+  },
+  "admin": {
+    "sidebar": {
+      "dashboard": "لوحة التحكم",
+      "products": "المنتجات",
+      "categories": "الفئات",
+      "appearance": "المظهر",
+      "settings": "الإعدادات",
+      "checkout": "الدفع",
+      "logout": "تسجيل الخروج"
+    },
+    "dashboard": {
+      "title": "لوحة التحكم",
+      "totalProducts": "إجمالي المنتجات",
+      "totalCategories": "إجمالي الفئات",
+      "checkoutPlatform": "منصة الدفع",
+      "storeStatus": "حالة المتجر",
+      "storageUsed": "المساحة المستخدمة"
+    },
+    "productForm": {
+      "title": "منتج",
+      "name": "الاسم",
+      "slug": "المعرف",
+      "description": "الوصف",
+      "price": "السعر",
+      "comparePrice": "السعر قبل الخصم",
+      "category": "الفئة",
+      "images": "الصور",
+      "upload": "رفع",
+      "stock": "المخزون",
+      "inStock": "متوفر",
+      "featured": "مميز",
+      "volume": "الحجم",
+      "concentration": "التركيز",
+      "topNotes": "مكونات المقدمة",
+      "heartNotes": "مكونات القلب",
+      "baseNotes": "مكونات الأساس",
+      "tags": "الوسوم",
+      "save": "حفظ",
+      "cancel": "إلغاء",
+      "delete": "حذف"
+    },
+    "categoryForm": {
+      "title": "فئة",
+      "name": "الاسم",
+      "slug": "المعرف",
+      "description": "الوصف",
+      "image": "الصورة",
+      "save": "حفظ",
+      "cancel": "إلغاء"
+    },
+    "appearanceForm": {
+      "title": "المظهر",
+      "colors": "الألوان",
+      "primary": "الأساسي",
+      "secondary": "الثانوي",
+      "accent": "التمييز",
+      "background": "الخلفية",
+      "surface": "السطح",
+      "text": "النص",
+      "muted": "الخافت",
+      "fonts": "الخطوط",
+      "headingFont": "خط العناوين",
+      "bodyFont": "خط النص",
+      "layout": "التخطيط",
+      "navbarStyle": "نمط الشريط العلوي",
+      "footerStyle": "نمط التذييل",
+      "productCardStyle": "نمط بطاقة المنتج",
+      "borderRadius": "زوايا الحواف",
+      "buttonStyle": "نمط الأزرار"
+    },
+    "settingsForm": {
+      "title": "الإعدادات",
+      "storeName": "اسم المتجر",
+      "storeDescription": "وصف المتجر",
+      "logo": "الشعار",
+      "currency": "العملة",
+      "currencySymbol": "رمز العملة",
+      "contactEmail": "البريد الإلكتروني",
+      "contactPhone": "الهاتف",
+      "contactAddress": "العنوان",
+      "socialMedia": "وسائل التواصل"
+    },
+    "checkoutForm": {
+      "title": "إعدادات الدفع",
+      "platform": "المنصة",
+      "whatsappNumber": "رقم واتساب",
+      "telegramUsername": "معرف تيليجرام",
+      "template": "قالب الرسالة",
+      "discountLabel": "عنوان الخصم"
+    }
+  },
+  "login": {
+    "title": "تسجيل الدخول",
+    "subtitle": "مرحباً بعودتك",
+    "email": "البريد الإلكتروني",
+    "emailPlaceholder": "أدخل بريدك الإلكتروني",
+    "password": "كلمة المرور",
+    "passwordPlaceholder": "أدخل كلمة المرور",
+    "submit": "دخول",
+    "submitting": "جاري الدخول...",
+    "invalidCredentials": "بيانات الدخول غير صحيحة",
+    "genericError": "حدث خطأ، حاول مرة أخرى",
+    "adminOnly": "للمشرفين فقط"
+  },
+  "toast": {
+    "addedToCart": "تمت الإضافة للسلة",
+    "removedFromCart": "تمت الإزالة من السلة",
+    "saved": "تم الحفظ",
+    "deleted": "تم الحذف",
+    "error": "حدث خطأ",
+    "uploadSuccess": "تم الرفع بنجاح",
+    "loginSuccess": "تم تسجيل الدخول",
+    "logoutSuccess": "تم تسجيل الخروج"
+  },
+  "empty": {
+    "noProducts": "لا توجد منتجات",
+    "noCategories": "لا توجد فئات",
+    "noResults": "لا توجد نتائج"
+  },
+  "confirm": {
+    "deleteProduct": "هل أنت متأكد من حذف هذا المنتج؟",
+    "deleteCategory": "هل أنت متأكد من حذف هذه الفئة؟",
+    "confirm": "تأكيد",
+    "cancel": "إلغاء"
+  },
+  "suspended": {
+    "title": "المتجر معلق",
+    "message": "هذا المتجر معلق حالياً. يرجى العودة لاحقاً."
+  }
+}

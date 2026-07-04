@@ -1,0 +1,223 @@
+{
+  "common": {
+    "loading": "بارکردن...",
+    "error": "هەڵەیەک ڕوویدا",
+    "retry": "هەوڵبدەرەوە",
+    "cancel": "پاشگەزبوونەوە",
+    "save": "پاشەکەوتکردن",
+    "delete": "سڕینەوە",
+    "edit": "دەستکاری",
+    "back": "گەڕانەوە",
+    "close": "داخستن",
+    "yes": "بەڵێ",
+    "no": "نەخێر"
+  },
+  "navbar": {
+    "storeName": "فرۆشگا",
+    "searchPlaceholder": "بگەڕێ بۆ بۆنەکان...",
+    "cart": "سەبەتە",
+    "menu": "لیست",
+    "home": "سەرەکی",
+    "products": "بەرهەمەکان",
+    "categories": "پۆلەکان",
+    "about": "دەربارە",
+    "contact": "پەیوەندی"
+  },
+  "footer": {
+    "copyright": "© {year} هەموو مافەکان پارێزراون",
+    "quickLinks": "بەستەرە خێراکان",
+    "followUs": "شوێنمان بکەون",
+    "contact": "پەیوەندیمان پێوە بکە",
+    "privacy": "سیاسەتی تایبەتی",
+    "terms": "مەرجەکان"
+  },
+  "bottomNav": {
+    "home": "سەرەکی",
+    "products": "بەرهەمەکان",
+    "cart": "سەبەتە",
+    "search": "گەڕان"
+  },
+  "hero": {
+    "shopNow": "ئێستا بکڕە",
+    "discover": "بدۆزەرەوە"
+  },
+  "productCard": {
+    "addToCart": "زیادکردن بۆ سەبەتە",
+    "outOfStock": "نەماوە",
+    "saleBadge": "داشکاندن",
+    "newBadge": "نوێ",
+    "featuredBadge": "تایبەت",
+    "viewDetails": "بینینی زانیاری"
+  },
+  "productDetail": {
+    "addToCart": "زیادکردن بۆ سەبەتە",
+    "quantity": "بڕ",
+    "gallery": "وێنەکان",
+    "notes": "پێکهاتەکان",
+    "topNotes": "سەرەوە",
+    "heartNotes": "دڵ",
+    "baseNotes": "بنکە",
+    "description": "وەسف",
+    "details": "زانیاری",
+    "fragrance": "بۆن",
+    "volume": "قەبارە",
+    "concentration": "چڕی",
+    "share": "بڵاوکردنەوە"
+  },
+  "cart": {
+    "title": "سەبەتەی کڕین",
+    "empty": "سەبەتەکەت بەتاڵە",
+    "emptySubtitle": "بەرهەم زیاد بکە",
+    "total": "کۆی گشتی",
+    "subtotal": "کۆی بەشەکی",
+    "checkout": "تەواوکردنی داواکاری",
+    "remove": "سڕینەوە",
+    "continueShopping": "بەردەوامبوونی کڕین",
+    "quantity": "بڕ"
+  },
+  "search": {
+    "placeholder": "بگەڕێ بۆ بۆنەکان...",
+    "noResults": "هیچ ئەنجامێک نییە",
+    "results": "ئەنجامەکان",
+    "search": "گەڕان"
+  },
+  "categories": {
+    "title": "کڕین بەپێی پۆل",
+    "viewAll": "بینینی هەموو",
+    "browse": "گەڕان"
+  },
+  "featured": {
+    "title": "بەرهەمە تایبەتەکان",
+    "subtitle": "هەڵبژاردەکانمان",
+    "viewAll": "بینینی هەموو"
+  },
+  "admin": {
+    "sidebar": {
+      "dashboard": "داشبۆرد",
+      "products": "بەرهەمەکان",
+      "categories": "پۆلەکان",
+      "appearance": "دیمەن",
+      "settings": "ڕێکخستنەکان",
+      "checkout": "پارەدان",
+      "logout": "دەرچوون"
+    },
+    "dashboard": {
+      "title": "داشبۆرد",
+      "totalProducts": "کۆی بەرهەمەکان",
+      "totalCategories": "کۆی پۆلەکان",
+      "checkoutPlatform": "پلاتفۆرمی پارەدان",
+      "storeStatus": "دۆخی فرۆشگا",
+      "storageUsed": "بەکارهاتووی گەنجینە"
+    },
+    "productForm": {
+      "title": "بەرهەم",
+      "name": "ناو",
+      "slug": "ناسنامە",
+      "description": "وەسف",
+      "price": "نرخ",
+      "comparePrice": "نرخی پێش داشکاندن",
+      "category": "پۆل",
+      "images": "وێنەکان",
+      "upload": "بارکردن",
+      "stock": "کۆگا",
+      "inStock": "بەردەستە",
+      "featured": "تایبەت",
+      "volume": "قەبارە",
+      "concentration": "چڕی",
+      "topNotes": "پێکهاتەی سەرەوە",
+      "heartNotes": "پێکهاتەی دڵ",
+      "baseNotes": "پێکهاتەی بنکە",
+      "tags": "تاگەکان",
+      "save": "پاشەکەوت",
+      "cancel": "پاشگەزبوونەوە",
+      "delete": "سڕینەوە"
+    },
+    "categoryForm": {
+      "title": "پۆل",
+      "name": "ناو",
+      "slug": "ناسنامە",
+      "description": "وەسف",
+      "image": "وێنە",
+      "save": "پاشەکەوت",
+      "cancel": "پاشگەزبوونەوە"
+    },
+    "appearanceForm": {
+      "title": "دیمەن",
+      "colors": "ڕەنگەکان",
+      "primary": "سەرەکی",
+      "secondary": "دووەم",
+      "accent": "جیاکەرەوە",
+      "background": "پاشبنەما",
+      "surface": "ڕوو",
+      "text": "دەق",
+      "muted": "کاڵ",
+      "fonts": "فۆنتەکان",
+      "headingFont": "فۆنتی سەردێڕ",
+      "bodyFont": "فۆنتی دەق",
+      "layout": "پێکهاتە",
+      "navbarStyle": "شێوازی سەرەوە",
+      "footerStyle": "شێوازی خوارەوە",
+      "productCardStyle": "شێوازی کارتی بەرهەم",
+      "borderRadius": "گۆشە",
+      "buttonStyle": "شێوازی دوگمە"
+    },
+    "settingsForm": {
+      "title": "ڕێکخستنەکان",
+      "storeName": "ناوی فرۆشگا",
+      "storeDescription": "وەسفی فرۆشگا",
+      "logo": "لۆگۆ",
+      "currency": "دراو",
+      "currencySymbol": "هێمای دراو",
+      "contactEmail": "ئیمەیڵ",
+      "contactPhone": "تەلەفۆن",
+      "contactAddress": "ناونیشان",
+      "socialMedia": "سۆشیاڵ میدیا"
+    },
+    "checkoutForm": {
+      "title": "ڕێکخستنی پارەدان",
+      "platform": "پلاتفۆرم",
+      "whatsappNumber": "ژمارەی واتساپ",
+      "telegramUsername": "ناوی تێلێگرام",
+      "template": "قاڵبی نامە",
+      "discountLabel": "ناونیشانی داشکاندن"
+    }
+  },
+  "login": {
+    "title": "چوونەژوورەوە",
+    "subtitle": "بەخێربێیتەوە",
+    "email": "ئیمەیڵ",
+    "emailPlaceholder": "ئیمەیڵەکەت بنووسە",
+    "password": "وشەی نهێنی",
+    "passwordPlaceholder": "وشەی نهێنی بنووسە",
+    "submit": "چوونەژوورەوە",
+    "submitting": "چوونەژوورەوە...",
+    "invalidCredentials": "زانیاری هەڵەیە",
+    "genericError": "هەڵەیەک ڕوویدا، دوبارە هەوڵبدە",
+    "adminOnly": "تەنها بۆ بەڕێوەبەران"
+  },
+  "toast": {
+    "addedToCart": "زیادکرا بۆ سەبەتە",
+    "removedFromCart": "سڕایەوە لە سەبەتە",
+    "saved": "پاشەکەوتکرا",
+    "deleted": "سڕایەوە",
+    "error": "هەڵەیەک ڕوویدا",
+    "uploadSuccess": "بەسەرکەوتوویی بارکرا",
+    "loginSuccess": "چوویتەژوورەوە",
+    "logoutSuccess": "دەرچوویت"
+  },
+  "empty": {
+    "noProducts": "هیچ بەرهەمێک نییە",
+    "noCategories": "هیچ پۆلێک نییە",
+    "noResults": "هیچ ئەنجامێک نییە"
+  },
+  "confirm": {
+    "deleteProduct": "دڵنیایت لە سڕینەوەی ئەم بەرهەمە؟",
+    "deleteCategory": "دڵنیایت لە سڕینەوەی ئەم پۆلە؟",
+    "confirm": "پشتڕاستکردنەوە",
+    "cancel": "پاشگەزبوونەوە"
+  },
+  "suspended": {
+    "title": "فرۆشگا ڕاگیراوە",
+    "message": "ئەم فرۆشگا ئێستا ڕاگیراوە. تکایە دواتر بگەڕێوە."
+  }
+}
